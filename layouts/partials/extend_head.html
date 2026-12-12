@@ -16,3 +16,28 @@
     });
 </script>
 {{- end }}
+
+{{- if .Params.portfolio }}
+<style>
+  /* 并排对比图 */
+  .ab { display: flex; gap: .6rem; flex-wrap: wrap; margin: 1.2rem 0; }
+  .ab figure { flex: 1 1 150px; margin: 0; }
+  .ab figure img { width: 100%; height: auto; display: block; border-radius: 6px; }
+  .ab figcaption { text-align: center; font-size: .82rem; opacity: .6; margin-top: .4rem; }
+  .post-content img { border-radius: 6px; border: 1px solid rgba(128,128,128,.18); }
+  .ab.art figure img { aspect-ratio: 2 / 3; object-fit: cover; object-position: center top; }
+
+  /* 黑白数据表 */
+  .spec { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: .92rem; }
+  .spec th, .spec td { padding: .5rem .7rem; border-bottom: 1px solid rgba(128,128,128,.25); text-align: left; }
+  .spec th { font-weight: 600; opacity: .75; font-size: .86rem; }
+  .spec td.num { font-family: ui-monospace, Consolas, monospace; }
+  .spec .good { font-weight: 600; }
+
+  /* 小节开头的一句话结论 */
+  .lead { font-size: .95rem; opacity: .78; border-left: 3px solid rgba(128,128,128,.45); padding-left: .8rem; margin: 1rem 0 1.2rem; }
+
+  /* 备注条 */
+  .note { font-size: .82rem; opacity: .62; margin-top: 1.4rem; }
+</style>
+{{- end }}
